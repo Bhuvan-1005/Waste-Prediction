@@ -1,0 +1,80 @@
+{
+  "0": {
+    "name": "Focus on Recycling Programs",
+    "description": "Implement comprehensive recycling programs with public education campaigns",
+    "actions": [
+      "Launch public awareness campaigns",
+      "Install recycling bins in strategic locations",
+      "Partner with recycling companies",
+      "Implement sorting facilities"
+    ],
+    "expected_reduction": "20-35%",
+    "timeframe": "6-12 months",
+    "cost_efficiency": "High"
+  },
+  "1": {
+    "name": "Improve Collection Infrastructure",
+    "description": "Upgrade waste collection systems and transportation infrastructure",
+    "actions": [
+      "Purchase modern collection vehicles",
+      "Optimize collection routes",
+      "Install smart bins with sensors",
+      "Upgrade transfer stations"
+    ],
+    "expected_reduction": "15-25%",
+    "timeframe": "12-18 months",
+    "cost_efficiency": "Medium"
+  },
+  "2": {
+    "name": "Waste-to-Energy Solutions",
+    "description": "Convert waste into renewable energy through incineration or gasification",
+    "actions": [
+      "Build waste-to-energy plants",
+      "Implement gasification technology",
+      "Generate electricity from waste",
+      "Create district heating systems"
+    ],
+    "expected_reduction": "40-60%",
+    "timeframe": "24-36 months",
+    "cost_efficiency": "High (long-term)"
+  },
+  "3": {
+    "name": "Composting and Organic Waste Management",
+    "description": "Focus on organic waste composting and agricultural applications",
+    "actions": [
+      "Set up community composting centers",
+      "Distribute home composting bins",
+      "Partner with local farms",
+      "Create biogas from organic waste"
+    ],
+    "expected_reduction": "25-40%",
+    "timeframe": "6-12 months",
+    "cost_efficiency": "Very High"
+  },
+  "4": {
+    "name": "Landfill Optimization",
+    "description": "Optimize landfill operations with modern techniques",
+    "actions": [
+      "Implement proper waste compaction",
+      "Install methane capture systems",
+      "Create leachate treatment facilities",
+      "Plan future landfill expansion"
+    ],
+    "expected_reduction": "10-20%",
+    "timeframe": "3-6 months",
+    "cost_efficiency": "Low"
+  },
+  "5": {
+    "name": "Comprehensive Multi-Strategy Approach",
+    "description": "Implement multiple strategies for maximum impact",
+    "actions": [
+      "Combine recycling and composting programs",
+      "Upgrade infrastructure while implementing WtE",
+      "Public-private partnerships",
+      "Integrated waste management system"
+    ],
+    "expected_reduction": "45-70%",
+    "timeframe": "18-36 months",
+    "cost_efficiency": "Very High (long-term)"
+  }
+}
